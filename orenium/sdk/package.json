@@ -1,0 +1,27 @@
+{
+  "name": "@orenium/sdk",
+  "version": "0.1.0",
+  "description": "Orenium Protocol SDK — single-asset liquidity for Solana",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest",
+    "lint": "eslint . --ext .ts",
+    "prepare": "npm run build"
+  },
+  "keywords": ["orenium","solana","sdk","liquidity"],
+  "author": "Orenium Team",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.73.0",
+    "axios": "^1.4.0",
+    "zod": "^3.21.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "vitest": "^1.3.0",
+    "@types/node": "^20.3.1"
+  }
+}
